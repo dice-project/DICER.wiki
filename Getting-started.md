@@ -6,6 +6,8 @@ DICER comes with a set of pre-defined models which can be imported into a defaul
 
 ![Importing DICER provided default models from the DICE IDE](https://github.com/dice-project/DICER/raw/master/doc/images/importing-default-models.png)
 
+![Imported DICER default models in the DICE IDE](https://github.com/dice-project/DICER/raw/master/doc/images/imported-default-models.png)
+
 In the following we are going to define a sample DICER model in Eclipse Papyrus step by step with the aim of illustrating the DICER modeling method.
 
 First, one should model the necessary Cloud resources. Data-intensive technologies are tipically distributed systems running on clusters of nodes (virtual machines or containers). To model such aspect it is possible to use the DdsmVMsCluster stereotype to be applied on a UML Device element.
