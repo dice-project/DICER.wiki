@@ -10,7 +10,7 @@ DICER comes with a set of pre-defined models which can be imported into a defaul
 
 Alternatively you can create a new DICE project which comes with an empty deployment model already configured with the DICE-Profiles:
 
-![Creating a New DICE Project](https://github.com/dice-project/DICER/raw/master/doc/images/importing-default-models.png)
+![Creating a New DICE Project](https://github.com/dice-project/DICER/raw/master/doc/images/creating-dice-project.png)
 
 In the following we are going to define a sample DICER model step by step with the aim of illustrating the DICER modeling method.
 
