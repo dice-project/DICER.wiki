@@ -8,16 +8,26 @@ DICER comes with a set of pre-defined models which can be imported into a defaul
 
 ![Imported DICER default models in the DICE IDE](https://github.com/dice-project/DICER/raw/master/doc/images/imported-default-models.png)
 
-In the following we are going to define a sample DICER model in Eclipse Papyrus step by step with the aim of illustrating the DICER modeling method.
+Alternatively you can create a new DICE project which comes with an empty deployment model already configured with the DICE-Profiles:
 
-First, one should model the necessary Cloud resources. Data-intensive technologies are tipically distributed systems running on clusters of nodes (virtual machines or containers). To model such aspect it is possible to use the DdsmVMsCluster stereotype to be applied on a UML Device element.
+![Creating a New DICE Project](https://github.com/dice-project/DICER/raw/master/doc/images/importing-default-models.png)
+
+In the following we are going to define a sample DICER model step by step with the aim of illustrating the DICER modeling method.
+
+First, one should model the necessary Cloud resources. Data-intensive technologies are tipYcally distributed systems running on clusters of nodes (virtual machines or containers). To model such aspect it is possible to use the DdsmVMsCluster stereotype to be applied on a UML Device element:
+
+
+![Modeling Cloud resouces.](https://github.com/dice-project/DICER/raw/master/doc/images/modeling-infra.png)
 
 Data-intensive technologies are then just software platforms running on the available clusters in a distributed fashion. Some of them are responsible to actually executing DIAs and are called execution engines. The DDSM package of the DICE-Profiles provides specific stereotypes for the various supported technologies (such as Spark, Storm or Cassandra). Such stereotypes have to be applied on UML Node elements that are placed within the previously instantiated DdsmVMsCluster Devices. Execution engines, e.g. Spark or Storm, should be model as UML ExecutionEnvironment with applied the corresponding stereotype.
 
+![Modeling Big Data platforms.](https://github.com/dice-project/DICER/raw/master/doc/images/modeling-platforms.png)
+
 Finally DIA running on top of the resulting infrastructure can be represented as UML Artifacts annotated with the DdsmBigDataJob stereotype with a UML Deployment Dependency connecting them to the ExecutionEnvironment which is supposed to execute them. If a DIA needs other data-intensive platforms in order to operate, a UML Dependency can be used to model such aspect.
+
+![Modeling DIA deployment.](https://github.com/dice-project/DICER/raw/master/doc/images/modeling-app.png)
 
 All the provided stereotypes provide attributes to configure each data-intensive platform as well as the way DIAs are deployed.
 
 ### Generate TOSCA Blueprints
 
-Once a valid DICER model has been built, the corresponding TOSCA blueprint can be obtained by calling the DICER service (which must be run in advance to serve as the backend) via the provided Eclipse plugin. The plugin provides a simple Eclipse Run Configuration to contact the DICER service and get back the generated blueprint.
