@@ -4,7 +4,7 @@ DICER defines a modeling method to be followed which is based on UML Deployment 
 
 DICER comes with a set of pre-defined models which can be imported into a default Eclipse project using the DICER plugin from the DICE IDE:
 
-![Importing DICER provided default models from the DICE IDE](https://github.com/dice-project/DICER/raw/master/doc/images/importing-dicer-models.png)
+![Importing DICER provided default models from the DICE IDE](https://github.com/dice-project/DICER/raw/master/doc/images/importing-default-models.png)
 
 In the following we are going to define a sample DICER model in Eclipse Papyrus step by step with the aim of illustrating the DICER modeling method.
 
