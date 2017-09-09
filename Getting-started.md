@@ -34,6 +34,6 @@ All the provided stereotypes provide attributes to configure each data-intensive
 Once the modeling activities have been finalized, it is possible to invoke the DICER service via the provided Eclipse plugin to obtain the corresponding generated TOSCA blueprint. To this aim, the DICER plugin provides a specific Run Configuration, which can be configured, besides the location of the running instance of the DICER sevices, with the location of the input UML model and of the blueprint that will be received back. The obtained TOSCA blueprint can be visualized using a text editor and subsequently deployed using the DICE-Deployment-Service:
 
 
-![Modeling Big Data platforms.](https://github.com/dice-project/DICER/raw/master/doc/images/running-dicer.
+![Calling the DICER service via Run Configuration](https://github.com/dice-project/DICER/raw/master/doc/images/running-dicer.png)
 
-![Modeling Big Data platforms.](https://github.com/dice-project/DICER/raw/master/doc/images/generated-blueprint.png)
+![The generated TOSCA blueprint](https://github.com/dice-project/DICER/raw/master/doc/images/generated-blueprint.png)
